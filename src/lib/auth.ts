@@ -10,13 +10,18 @@ export const auth = betterAuth({
 	emailAndPassword: {
 		enabled: true,
 		requireEmailVerification: true,
-		async sendResetPassword(data, request) {},
+		revokeSessionsOnPasswordReset: true,
+		async sendResetPassword(data, request) {
+			console.table(data);
+		},
 		resetPasswordTokenExpiresIn: 15 * 60 * 1000,
 	},
 	emailVerification: {
 		sendOnSignUp: true,
 		autoSignInAfterVerification: true,
-		async sendVerificationEmail(data, request) {},
+		async sendVerificationEmail(data, request) {
+			console.table(data);
+		},
 		expiresIn: 15 * 60 * 1000,
 	},
 	plugins: [tanstackStartCookies()],

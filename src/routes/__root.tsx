@@ -10,13 +10,14 @@ import TanStackQueryDevtools from '../integrations/tanstack-query/devtools'
 
 import appCss from '../styles.css?url'
 
-import type { QueryClient } from '@tanstack/react-query'
-
-interface MyRouterContext {
-  queryClient: QueryClient
-}
+import type { MyRouterContext } from '#/types/router-context.ts';
+import { getSessionFn } from '#/server/middleware/auth.ts';
 
 export const Route = createRootRouteWithContext<MyRouterContext>()({
+  beforeLoad: async () => {
+		const session = await getSessionFn();
+		return { session };
+	},
   head: () => ({
     meta: [
       {
