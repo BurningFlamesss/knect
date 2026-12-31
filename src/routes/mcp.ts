@@ -4,7 +4,7 @@ import z from 'zod'
 
 import { handleMcpRequest } from '#/utils/mcp-handler'
 
-import { addTodo } from '#/mcp-todos'
+import { addTodo } from '#/mcp/todos.ts'
 
 const server = new McpServer({
   name: 'start-server',

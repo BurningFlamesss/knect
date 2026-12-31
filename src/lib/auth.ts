@@ -9,6 +9,19 @@ export const auth = betterAuth({
 
   emailAndPassword: {
     enabled: true,
+    requireEmailVerification: true,
+    sendResetPassword(data, request) {
+        
+    },
+    resetPasswordTokenExpiresIn: 15 * 60 * 1000,
+  },
+  emailVerification: {
+    sendOnSignUp: true,
+    expiresIn: 15 * 60 * 1000,
+    sendVerificationEmail(data, request) {
+        
+    },
+    autoSignInAfterVerification: true
   },
   plugins: [tanstackStartCookies()],
 })
