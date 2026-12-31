@@ -4,7 +4,7 @@ export const Route = createFileRoute('/')({ component: Home })
 
 function Home() {
   return (
-    <main>
+    <main className='h-screen w-screen overflow-hidden'>
       
     </main>
   )
