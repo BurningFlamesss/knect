@@ -18,27 +18,22 @@ export { Prisma }
 export * as $Enums from './enums.ts'
 export * from './enums.ts';
 /**
- * Model Todo
+ * Model User
  * 
  */
-export type Todo = Prisma.TodoModel
+export type User = Prisma.UserModel
 /**
- * Model user
+ * Model Session
  * 
  */
-export type user = Prisma.userModel
+export type Session = Prisma.SessionModel
 /**
- * Model session
+ * Model Account
  * 
  */
-export type session = Prisma.sessionModel
+export type Account = Prisma.AccountModel
 /**
- * Model account
+ * Model Verification
  * 
  */
-export type account = Prisma.accountModel
-/**
- * Model verification
- * 
- */
-export type verification = Prisma.verificationModel
+export type Verification = Prisma.VerificationModel

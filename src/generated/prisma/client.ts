@@ -31,8 +31,8 @@ export * from "./enums.ts"
  * const prisma = new PrismaClient({
  *   adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL })
  * })
- * // Fetch zero or more Todos
- * const todos = await prisma.todo.findMany()
+ * // Fetch zero or more Users
+ * const users = await prisma.user.findMany()
  * ```
  * 
  * Read more in our [docs](https://pris.ly/d/client).
@@ -42,27 +42,22 @@ export type PrismaClient<LogOpts extends Prisma.LogLevel = never, OmitOpts exten
 export { Prisma }
 
 /**
- * Model Todo
+ * Model User
  * 
  */
-export type Todo = Prisma.TodoModel
+export type User = Prisma.UserModel
 /**
- * Model user
+ * Model Session
  * 
  */
-export type user = Prisma.userModel
+export type Session = Prisma.SessionModel
 /**
- * Model session
+ * Model Account
  * 
  */
-export type session = Prisma.sessionModel
+export type Account = Prisma.AccountModel
 /**
- * Model account
+ * Model Verification
  * 
  */
-export type account = Prisma.accountModel
-/**
- * Model verification
- * 
- */
-export type verification = Prisma.verificationModel
+export type Verification = Prisma.VerificationModel
